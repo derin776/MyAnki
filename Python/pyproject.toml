@@ -1,0 +1,5 @@
+[project]
+name = "UntitledProject"
+
+[tool.pyside6-project]
+files = ["main.py", "database.py", "sm2.py", "settings.py", "autogen/settings.py"]

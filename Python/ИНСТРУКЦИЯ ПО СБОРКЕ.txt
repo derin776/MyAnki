@@ -1,0 +1,8 @@
+1. открываешь pysidedeploy.spec
+2. меняешь input_file на Python\main.py
+3. меняешь exec_directory
+4. открываешь в пуске x64 Native Tools Command Prompt for VS
+5. команды:
+cd /d "C:\something_important\kursach\kursach_design\UntitledProject"
+Python\.qtcreator\Python_3_11_3venv\Scripts\activate.bat
+pyside6-deploy -c Python\pysidedeploy.spec

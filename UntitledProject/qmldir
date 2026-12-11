@@ -1,0 +1,5 @@
+module UntitledProject
+singleton Constants 1.0 Constants.qml
+singleton SettingsVariables 1.0 SettingsVariables.qml
+EventListSimulator 1.0 EventListSimulator.qml
+EventListModel 1.0 EventListModel.qml

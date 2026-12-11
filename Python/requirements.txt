@@ -1,0 +1,9 @@
+attrs==26.1.0
+Nuitka==4.1.1
+PySide6==6.12.1
+PySide6_Addons==6.12.1
+PySide6_Essentials==6.12.1
+PySide6_Pdf==6.12.1.140
+PySide6_WebEngine==6.12.1.140
+shiboken6==6.12.1
+supermemo2==3.0.1
